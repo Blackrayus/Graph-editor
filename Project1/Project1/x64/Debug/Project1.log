@@ -1,0 +1,26 @@
+﻿  Source.cpp
+C:\Users\Александр\source\repos\Project1\Project1\GraphicEditor.h(76,31): warning C4244: инициализация: преобразование "float" в "int", возможна потеря данных
+  (компиляция исходного файла "Source.cpp")
+  
+C:\Users\Александр\source\repos\Project1\Project1\GraphicEditor.h(77,31): warning C4244: инициализация: преобразование "float" в "int", возможна потеря данных
+  (компиляция исходного файла "Source.cpp")
+  
+C:\Users\Александр\source\repos\Project1\Project1\GraphicEditor.h(116,31): warning C4267: return: преобразование из "size_t" в "int"; возможна потеря данных
+  (компиляция исходного файла "Source.cpp")
+  
+C:\Users\Александр\source\repos\Project1\Project1\GraphicEditor.h(479,33): warning C4244: инициализация: преобразование "LRESULT" в "int", возможна потеря данных
+  (компиляция исходного файла "Source.cpp")
+  
+C:\Users\Александр\source\repos\Project1\Project1\GraphicEditor.h(491,63): warning C4244: =: преобразование "LRESULT" в "int", возможна потеря данных
+  (компиляция исходного файла "Source.cpp")
+  
+C:\Users\Александр\source\repos\Project1\Project1\GraphicEditor.h(515,59): warning C4244: =: преобразование "LRESULT" в "int", возможна потеря данных
+  (компиляция исходного файла "Source.cpp")
+  
+C:\Users\Александр\source\repos\Project1\Project1\GraphicEditor.h(575,32): warning C4244: инициализация: преобразование "float" в "int", возможна потеря данных
+  (компиляция исходного файла "Source.cpp")
+  
+C:\Users\Александр\source\repos\Project1\Project1\GraphicEditor.h(576,32): warning C4244: инициализация: преобразование "float" в "int", возможна потеря данных
+  (компиляция исходного файла "Source.cpp")
+  
+  Project1.vcxproj -> C:\Users\Александр\source\repos\Project1\x64\Debug\Project1.exe
